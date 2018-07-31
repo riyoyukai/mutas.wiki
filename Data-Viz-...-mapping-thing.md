@@ -1,11 +1,14 @@
 # user
 1. user_id
 1. username
-1. display_name
-1. faction
-1. password
+1. password?
+1. birthdate
 1. email
 1. ip_address
+1. display_name
+1. faction
+1. user_pet_max_quantity
+1. tutorial_mode
 
 # pet
 1. pet_id
