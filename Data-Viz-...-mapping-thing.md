@@ -58,5 +58,19 @@
 # trade
 1. trade_id
 1. initiating_user_id
-1. receiving_user_id
+1. recipient_user_id
 1. (want to be able to offer pets, currency, and items in the same trade)
+1. created_dttm
+
+# message
+1. message_id
+1. sender_user_id
+1. recipient_user_id
+1. message_text
+1. created_dttm
+
+# friend_list
+1. friend_list_id
+1. user_id
+1. friend_user_id
+1. accepted_flag
