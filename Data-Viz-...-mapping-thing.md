@@ -10,6 +10,10 @@
 1. user_pet_max_quantity
 1. tutorial_mode
 
+# currency
+1. currency_id
+1. currency_name (gold, gasitem, soliditem, liquiditem)
+
 # pet
 1. pet_id
 1. species_name
@@ -34,4 +38,25 @@
 1. user_item_id
 1. user_id
 1. item_id
+1. quantity (should this be a thing or should this be done with group by...)
+
+# auction
+1. auction_id
+1. user_id
+1. item_id
 1. quantity
+1. end_dttm
+1. buyout_user_id
+1. auction_buyout_id
+
+# auction_buyout
+1. auction_buyout_id
+1. auction_id
+1. currency_id
+1. quantity
+
+# trade
+1. trade_id
+1. initiating_user_id
+1. receiving_user_id
+1. (want to be able to offer pets, currency, and items in the same trade)
