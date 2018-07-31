@@ -1,34 +1,33 @@
 # user
-user_id
-username
-display_name
-password
-email
-ip_address
+1. user_id
+1. username
+1. display_name
+1. password
+1. email
+1. ip_address
 
 # pet
-pet_id
-species_name
-mutates_into
+1. pet_id
+1. species_name
+1. mutates_into
 
 # user_pet
-user_pet_id
-user_id
-pet_id
-name
+1. user_pet_id
+1. user_id
+1. pet_id
+1. name
 
 # item
-item_id
-item_name
-item_category_id
+1. item_id
+1. item_name
+1. item_category_id
 
 # item_category
-item_category_id
-item_category_desc
+1. item_category_id
+1. item_category_desc
 
 # user_items
-user_item_id
-user_id
-item_id
-quantity
-
+1. user_item_id
+1. user_id
+1. item_id
+1. quantity
