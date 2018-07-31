@@ -69,8 +69,27 @@
 1. message_text
 1. created_dttm
 
-# friend_list
-1. friend_list_id
+# friend_request
+1. friend_request_id
 1. user_id
 1. friend_user_id
 1. accepted_flag
+1. created_dttm
+
+# forum
+1. forum_id
+1. forum_name
+
+# thread
+1. thread_id
+1. thread_name
+1. created_by_user_id
+1. forum_id
+1. created_dttm
+
+# post
+1. post_id
+1. thread_id
+1. post_text
+1. created_by_user_id
+1. created_dttm
