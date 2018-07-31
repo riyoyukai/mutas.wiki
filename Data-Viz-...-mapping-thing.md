@@ -2,6 +2,7 @@
 1. user_id
 1. username
 1. display_name
+1. faction
 1. password
 1. email
 1. ip_address
